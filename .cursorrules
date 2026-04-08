@@ -1,0 +1,44 @@
+# Cursor Rules
+
+## Code Style
+
+- Use consistent indentation (2 or 4 spaces)
+- Follow language-specific conventions
+- Use meaningful variable and function names
+
+## Naming Conventions
+
+- camelCase for variables and functions
+- PascalCase for classes and interfaces
+- UPPER_SNAKE_CASE for constants
+
+## File Organization
+
+- Group related code together
+- Keep files focused and modular
+- Use clear folder structure
+
+## Documentation
+
+- Add comments for complex logic
+- Document functions and classes
+- Keep documentation up to date
+
+## Testing
+
+- Write tests for critical functionality
+- Maintain good test coverage
+- Keep tests organized and named clearly
+
+## Performance
+
+- Optimize for readability first
+- Profile before optimizing
+- Avoid premature optimization
+
+## Best Practices
+
+- Keep functions small and focused
+- DRY - Don't Repeat Yourself
+- SOLID principles
+- Use meaningful error messages

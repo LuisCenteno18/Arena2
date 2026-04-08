@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "European Space Agency (ESA)",
+      "country": "France",
+      "city": "Paris",
+      "address": "8-10 rue Mario Nikis, 75015 Paris",
+      "latitude": 48.8452,
+      "longitude": 2.2933
+    },
+    {
+      "id": 2,
+      "name": "German Aerospace Center (DLR)",
+      "country": "Germany",
+      "city": "Cologne",
+      "address": "Linder Höhe, 51147 Cologne",
+      "latitude": 50.9383,
+      "longitude": 6.8656
+    },
+    {
+      "id": 3,
+      "name": "National Centre for Space Studies (CNES)",
+      "country": "France",
+      "city": "Paris",
+      "address": "2 Place Maurice Quentin, 75001 Paris",
+      "latitude": 48.8566,
+      "longitude": 2.3383
+    },
+    {
+      "id": 4,
+      "name": "Italian Space Agency (ASI)",
+      "country": "Italy",
+      "city": "Rome",
+      "address": "Viale Liegi 26, 00198 Rome",
+      "latitude": 41.9198,
+      "longitude": 12.4947
+    },
+    {
+      "id": 5,
+      "name": "UK Space Agency",
+      "country": "United Kingdom",
+      "city": "Swindon",
+      "address": "Polaris House, North Star Avenue, Swindon SN2 1ET",
+      "latitude": 51.5502,
+      "longitude": -1.7855
+    },
+    {
+      "id": 6,
+      "name": "Spanish National Research Council (CSIC)",
+      "country": "Spain",
+      "city": "Madrid",
+      "address": "Serrano 144, 28006 Madrid",
+      "latitude": 40.4447,
+      "longitude": -3.6875
+    },
+    {
+      "id": 7,
+      "name": "Belgian Federal Science Policy Office (BELSPO)",
+      "country": "Belgium",
+      "city": "Brussels",
+      "address": "Rue de la Science 8, 1000 Brussels",
+      "latitude": 50.8503,
+      "longitude": 4.3758
+    },
+    {
+      "id": 8,
+      "name": "Netherlands Organisation for Applied Scientific Research (TNO)",
+      "country": "Netherlands",
+      "city": "The Hague",
+      "address": "Lange Kleiweg 137, 2288 GJ The Hague",
+      "latitude": 52.0705,
+      "longitude": 4.3007
+    },
+    {
+      "id": 9,
+      "name": "Swedish National Space Agency (SNSA)",
+      "country": "Sweden",
+      "city": "Solna",
+      "address": "Box 4044, 171 04 Solna",
+      "latitude": 59.3505,
+      "longitude": 18.0075
+    },
+    {
+      "id": 10,
+      "name": "Polish Space Agency (POLSA)",
+      "country": "Poland",
+      "city": "Warsaw",
+      "address": "Ul. Zwirki i Wigury 9, 02-089 Warsaw",
+      "latitude": 52.0987,
+      "longitude": 21.0214
+    },
+    {
+      "id": 11,
+      "name": "Czech Space Office",
+      "country": "Czech Republic",
+      "city": "Prague",
+      "address": "Na Prikope 31, 110 00 Prague",
+      "latitude": 50.0873,
+      "longitude": 14.4268
+    },
+    {
+      "id": 12,
+      "name": "Portuguese Space Agency (AEP)",
+      "country": "Portugal",
+      "city": "Lisbon",
+      "address": "Avenida D. Carlos I, 130, 1200-648 Lisbon",
+      "latitude": 38.6818,
+      "longitude": -9.1571
+    },
+    {
+      "id": 13,
+      "name": "Austrian Space Agency",
+      "country": "Austria",
+      "city": "Vienna",
+      "address": "Schwarzenbergplatz 6, 1030 Vienna",
+      "latitude": 48.5031,
+      "longitude": 16.3786
+    },
+    {
+      "id": 14,
+      "name": "Danish National Space Institute",
+      "country": "Denmark",
+      "city": "Copenhagen",
+      "address": "Technosquare, Abildaager 34, 2100 Copenhagen",
+      "latitude": 55.6761,
+      "longitude": 12.5881
+    },
+    {
+      "id": 15,
+      "name": "Hellenic Air Force",
+      "country": "Greece",
+      "city": "Athens",
+      "address": "Holargos Air Base, 154 51 Holargos",
+      "latitude": 37.9908,
+      "longitude": 23.7975
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "esa-space-network-atlas",
+  "version": "1.0.0",
+  "description": "Real-time interactive atlas of European Space Agency member space agencies with map and data table",
+  "main": "index.html",
+  "scripts": {
+    "serve": "http-server -p 8000",
+    "test": "echo \"No tests configured yet\"",
+    "lint": "echo \"No linter configured yet\""
+  },
+  "keywords": [
+    "space",
+    "esa",
+    "european-space-agency",
+    "map",
+    "atlas",
+    "interactive",
+    "leaflet",
+    "geography"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/Arena2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/Arena2/issues"
+  },
+  "homepage": "https://github.com/yourusername/Arena2#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
